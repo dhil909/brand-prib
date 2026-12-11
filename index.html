@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>dhilzz — CRIMINAL EDITION | dhilzz.web.id</title>
+
+<!-- PWA DHILZZ - BISA DI-INSTALL -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#FF1E1E">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="dhilzz">
+  
+  <!-- FAVICON - LOGO DHILZZ -->
+<link rel="icon" type="image/jpeg" href="https://dhilzz.web.id/foto-gue.jpg">
+<link rel="apple-touch-icon" href="https://dhilzz.web.id/foto-gue.jpg">
+
+<!-- PREVIEW LINK - KALO DI SHARE KE WA / IG JADI GANTENG -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dhilzz.web.id/">
+<meta property="og:title" content="DHILZ — XAUUSD Trader • Creator | dhilzz.web.id">
+<meta property="og:description" content="Dhilz — XAUUSD / Gold Trader, Creator & App Builder. Playlist A7X di Auvalys, DompetKu, & semua link gue ada di sini.">
+<meta property="og:image" content="https://dhilzz.web.id/foto-gue.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DHILZ — XAUUSD Trader • Creator">
+<meta name="twitter:description" content="XAUUSD Trader • Creator • App Builder • Depok. Semua link gue di dhilzz.web.id">
+<meta name="twitter:image" content="https://dhilzz.web.id/foto-gue.jpg">
+<meta name="description" content="dhilzz.web.id — Dhilz, XAUUSD Trader, Creator & App Builder dari Depok. Playlist A7X, DompetKu, dan semua link.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Instrument+Serif:ital@0;1&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Plus Jakarta Sans',sans-serif}
+  body{background:#0A0A0A;color:#fff}
+  .wrap{max-width:480px;margin:0 auto;padding:18px 16px 50px;animation:up .6s ease}
+  @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+  .nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+  .logo{font-family:'Bebas Neue';font-size:26px;letter-spacing:2px}
+  .logo span{color:#FF1E1E}
+  .pill{font-size:10px;background:#1A0000;border:1px solid #FF1E1E;color:#FF6B6B;padding:6px 10px;border-radius:99px;font-weight:800;letter-spacing:1px}
+  .photo-card{position:relative;border-radius:20px;overflow:hidden;border:2px solid #FF1E1E;height:430px;background:#111;box-shadow:0 0 40px rgba(255,30,30,.25)}
+  .photo-card img{width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block;filter:grayscale(20%) contrast(1.1)}
+  .photo-card::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.98) 0%,rgba(0,0,0,.4) 42%,transparent 70%)}
+  .wanted{position:absolute;top:14px;right:14px;z-index:3;background:#FF1E1E;color:#fff;font-family:'Bebas Neue';font-size:16px;letter-spacing:2px;padding:6px 12px;transform:rotate(4deg)}
+  .photo-info{position:absolute;bottom:0;left:0;right:0;padding:20px;z-index:2}
+  .photo-info h1{font-family:'Bebas Neue';font-size:44px;letter-spacing:1px;line-height:.9}
+  .photo-info h1 span{font-family:'Instrument Serif';font-style:italic;color:#FF6B6B;font-size:30px;letter-spacing:0}
+  .photo-info p{font-size:12.5px;color:#DDD;margin-top:8px;line-height:1.5}
+  .badges{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+  .badge{font-size:10px;font-weight:800;padding:5px 9px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px)}
+  .badge.red{background:#FF1E1E;border-color:#FF1E1E}
+  .actions{display:flex;gap:10px;margin-top:18px}
+  .btn{flex:1;padding:13px;border-radius:12px;text-align:center;text-decoration:none;font-weight:800;font-size:13px}
+  .btn-red{background:#FF1E1E;color:#fff}
+  .btn-dark{background:#1A1A1A;color:#fff;border:1px solid #333}
+  .sec{margin-top:28px}
+  .sec h2{font-family:'Bebas Neue';font-size:22px;letter-spacing:2px;display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+  .sec h2 span{font-family:'Plus Jakarta Sans';font-size:11px;color:#FF6B6B;letter-spacing:1px}
+  .card{background:#141414;border:1px solid #2A2A2A;border-radius:18px;padding:16px}
+  .song{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #222}
+  .song:last-child{border-bottom:none}
+  .num{font-family:'Bebas Neue';font-size:20px;color:#FF1E1E;width:24px;text-align:center}
+  .cover{width:48px;height:48px;min-width:48px;border-radius:10px;background:linear-gradient(135deg,#FF1E1E,#000);display:flex;align-items:center;justify-content:center;font-size:20px;border:1px solid #333}
+  .song b{font-size:13.5px;display:block}
+  .song small{font-size:11.5px;color:#999}
+  .play{margin-left:auto;width:36px;height:36px;border-radius:50%;background:#FF1E1E;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:14px}
+  .work{display:flex;gap:14px}
+  .work-ic{width:54px;height:54px;min-width:54px;border-radius:14px;background:#FF1E1E;display:flex;align-items:center;justify-content:center;font-size:24px}
+  .work h3{font-size:15px}
+  .work p{font-size:12.5px;color:#9CA3AF;line-height:1.55;margin-top:4px}
+  .tag{display:inline-block;background:#FF1E1E;color:#fff;font-size:10px;font-weight:800;padding:4px 8px;border-radius:99px;margin-top:10px}
+  .link{display:flex;align-items:center;gap:13px;background:#141414;border:1px solid #2A2A2A;padding:14px 16px;border-radius:16px;margin-bottom:10px;text-decoration:none;color:#fff}
+  .ic{width:42px;height:42px;min-width:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:19px}
+  .link b{font-size:14px;display:block}
+  .link small{color:#9CA3AF;font-size:12px}
+  .arr{margin-left:auto;color:#666}
+  .quote{text-align:center;font-family:'Instrument Serif';font-style:italic;font-size:18px;line-height:1.5;color:#DDD}
+  .quote span{font-family:'Plus Jakarta Sans';font-style:normal;font-size:11px;color:#FF6B6B;display:block;margin-top:10px;letter-spacing:1px;font-weight:700}
+  .foot{text-align:center;color:#666;font-size:11px;margin-top:30px;line-height:1.7}
+  .hidden{display:none!important}
+  body.fbi-mode { background: black !important; color: #00ff00 !important; }
+body.fbi-mode * { color: #00ff00 !important; border-color: #00ff00 !important; }
+</style>
+</head>
+<body>
+  <div id="siren" style="position:fixed;inset:0;pointer-events:none;z-index:1000;opacity:0"></div>
+  <div id="pageHome">
+<div class="wrap">
+  <div class="nav"><div class="logo">DHILZZ<span> .WEB.ID</span></div><div class="pill">● CRIMINAL EDITION</div></div>
+
+  <div class="photo-card" onclick="rahasia()" style="cursor:pointer">
+    <div class="wanted" onclick="siren(event)" style="cursor:pointer">★ MOST WANTED ★</div>
+    <img src="foto-gue.jpg" alt="Dhilz">
+    <div class="photo-info">
+      <h1>DHILZ <span>— dhilzz</span></h1>
+      <p>Creator • Trader • App Builder • Bogor, ID<br>“Bukan penjahat, cuma vibes-nya aja yang kriminal.”</p>
+      <div class="badges"><span class="badge red">⚠ A7X FAN</span><span class="badge">🎓 GRADUATION</span><span class="badge">⚡ Branding</span></div>
+    </div>
+  </div>
+  <div class="actions">
+    <a class="btn btn-red" href="https://wa.me/628816118707?text=Halo%20Dhilz,%20gue%20dari%20dhilzz.web.id">💬 CHAT GUE</a>
+    <a class="btn btn-dark" href="https://instagram.com/dzyy.09">📸 INSTAGRAM</a>
+  </div>
+<p id="rahasiaText" style="text-align:center;color:#ffcc00;margin-top:10px;min-height:24px"></p>
+  <div id="countdown" style="text-align:center;font-weight:bold;color:yellow;margin-top:10px"></div>
+  <button onclick="fbiMode()" style="display:block;margin:10px auto;padding:8px 15px;background:black;color:#00ff00;border:1px solid #00ff00;border-radius:8px;cursor:pointer">🕵️ FBI MODE</button>
+  <!-- QR + SAVE CONTACT - DHILZZ BRAND -->
+<div class="sec">
+  <div class="card" style="text-align:center;padding:20px">
+    <h3 style="font-family:'Bebas Neue';font-size:22px;letter-spacing:2px">SCAN GUE 📱</h3>
+    <p style="font-size:12px;color:#9CA3AF;margin:6px 0 14px">Scan QR ini, langsung kebuka dhilzz.web.id</p>
+    <!-- QR CODE OTOMATIS DARI dhilzz.web.id -->
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=10&color=255-255-255&bgcolor=0-0-0&data=https://dhilzz.web.id" alt="QR dhilzz.web.id" style="width:160px;height:160px;border-radius:14px;border:3px solid #FF1E1E;background:#000;padding:10px">
+    <p style="font-size:11px;color:#666;margin-top:10px">dhilzz.web.id</p>
+    <div style="display:flex;gap:10px;margin-top:14px">
+      <a href="https://wa.me/628816118707?text=Halo%20Dhilz,%20gue%20scan%20QR%20lu%20di%20dhilzz.web.id" style="flex:1;background:#FF1E1E;color:#fff;padding:12px;border-radius:12px;text-decoration:none;font-weight:800;font-size:12px">💬 CHAT GUE</a>
+      <!-- SAVE CONTACT - VCARD -->
+      <a href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0AVERSION%3A3.0%0AFN%3ADhilz%20-%20dhilzz%0AORG%3Adhilzz.web.id%0ATEL%3Btype%3DCELL%3A%2B628816118707%0AEMAIL%3Adhilzzxtrade%40gmail.com%0AURL%3Ahttps%3A%2F%2Fdhilzz.web.id%0ANOTE%3AXAUUSD%20Trader%20%7C%20Creator%20%7C%20App%20Builder%0AEND%3AVCARD" download="Dhilz-dhilzz.vcf" style="flex:1;background:#1A1A1A;color:#fff;padding:12px;border-radius:12px;text-decoration:none;font-weight:800;font-size:12px;border:1px solid #333">📇 SAVE CONTACT</a>
+    </div>
+    <p style="font-size:11px;color:#666;margin-top:10px">Klik Save Contact, nomor + email + web gua langsung ke-save di HP lu.</p>
+  </div>
+</div>
+
+  <!-- PLAYLIST DHIL A7X DI AUVALYS -->
+  <style>
+  .cover{width:48px;height:48px;min-width:48px;border-radius:10px;overflow:hidden;border:1px solid #333;background:#000}
+  .cover img{width:100%;height:100%;object-fit:cover;display:block}
+</style>
+
+<!-- PLAYLIST DHIL A7X DI AUVALYS - COVER ASLI -->
+<div class="sec"><h2>MY A7X PLAYLIST <span>🔥 DI AUVALYS by dapxml</span></h2>
+  <div class="card">
+    <p style="font-size:12px;color:#999;margin-bottom:6px">Playlist “Dhil a7x” gue — dengerin full di Auvalys.</p>
+
+    <!-- 01 Nightmare - Album Nightmare -->
+    <div class="song"><div class="num">01</div><div class="cover"><img src="https://i.scdn.co/image/ab67616d0000b2738b83ab2ca2c034de5bcaa634" alt="Nightmare"></div><div><b>Nightmare</b><small>Avenged Sevenfold • Nightmare</small></div><a class="play" href="https://srv.auvalys.id/p/PZX879G2" target="_blank">▶</a></div>
+
+    <!-- 02 Hail To The King - Album Hail To The King -->
+    <div class="song"><div class="num">02</div><div class="cover"><img src="https://obivinilos.cl/wp-content/uploads/2019/10/Avenged-Sevenfold.jpg" alt="Hail To The King"></div><div><b>Hail To The King</b><small>Avenged Sevenfold • Hail To The King</small></div><a class="play" href="https://srv.auvalys.id/p/PZX879G2" target="_blank">▶</a></div>
+
+    <!-- 03 Afterlife - Album Self-Titled / Deathbat -->
+    <div class="song"><div class="num">03</div><div class="cover"><img src="https://i.discogs.com/8X-jqBW5HgMyhTijlt7tBriNyGcK2pNjRSd7eeX-SEI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzOTEw/Njk4LTE3NzcwMTU1/NjktOTQ4NC5qcGVn.jpeg" alt="Afterlife"></div><div><b>Afterlife</b><small>Avenged Sevenfold • Self-Titled</small></div><a class="play" href="https://srv.auvalys.id/p/PZX879G2" target="_blank">▶</a></div>
+
+    <!-- 04 Bat Country - Album City of Evil -->
+    <div class="song"><div class="num">04</div><div class="cover"><img src="https://shop.veeps.com/cdn/shop/files/4489018-3517570.jpg?v=1773166402&width=500" alt="Bat Country"></div><div><b>Bat Country</b><small>Avenged Sevenfold • City of Evil</small></div><a class="play" href="https://srv.auvalys.id/p/PZX879G2" target="_blank">▶</a></div>
+
+    <!-- 05 So Far Away - Album Nightmare -->
+    <div class="song"><div class="num">05</div><div class="cover"><img src="https://i.scdn.co/image/ab67616d0000b2738b83ab2ca2c034de5bcaa634" alt="So Far Away"></div><div><b>So Far Away</b><small>Avenged Sevenfold • Nightmare</small></div><a class="play" href="https://srv.auvalys.id/p/PZX879G2" target="_blank">▶</a></div>
+
+    <!-- 06 Dear God - Album Self-Titled -->
+    <div class="song"><div class="num">06</div><div class="cover"><img src="https://i.discogs.com/8X-jqBW5HgMyhTijlt7tBriNyGcK2pNjRSd7eeX-SEI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzOTEw/Njk4LTE3NzcwMTU1/NjktOTQ4NC5qcGVn.jpeg" alt="Dear God"></div><div><b>Dear God</b><small>Avenged Sevenfold • Self-Titled</small></div><a class="play" href="https://srv.auvalys.id/p/PZX879G2" target="_blank">▶</a></div>
+
+    <!-- 07 Almost Easy - Album Self-Titled -->
+    <div class="song"><div class="num">07</div><div class="cover"><img src="https://i.discogs.com/8X-jqBW5HgMyhTijlt7tBriNyGcK2pNjRSd7eeX-SEI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzOTEw/Njk4LTE3NzcwMTU1/NjktOTQ4NC5qcGVn.jpeg" alt="Almost Easy"></div><div><b>Almost Easy</b><small>Avenged Sevenfold • Self-Titled</small></div><a class="play" href="https://srv.auvalys.id/p/PZX879G2" target="_blank">▶</a></div>
+
+    <!-- 08 Seize The Day - Album City of Evil -->
+    <div class="song"><div class="num">08</div><div class="cover"><img src="https://shop.veeps.com/cdn/shop/files/4489018-3517570.jpg?v=1773166402&width=500" alt="Seize The Day"></div><div><b>Seize The Day</b><small>Avenged Sevenfold • City of Evil</small></div><a class="play" href="https://srv.auvalys.id/p/PZX879G2" target="_blank">▶</a></div>
+
+    <!-- 09 A Little Piece Of Heaven - Album Self-Titled -->
+    <div class="song"><div class="num">09</div><div class="cover"><img src="https://i.discogs.com/8X-jqBW5HgMyhTijlt7tBriNyGcK2pNjRSd7eeX-SEI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzOTEw/Njk4LTE3NzcwMTU1/NjktOTQ4NC5qcGVn.jpeg" alt="A Little Piece Of Heaven"></div><div><b>A Little Piece Of Heaven</b><small>Avenged Sevenfold • Self-Titled</small></div><a class="play" href="https://srv.auvalys.id/p/PZX879G2" target="_blank">▶</a></div>
+
+    <!-- 10 Buried Alive - Album Nightmare -->
+    <div class="song"><div class="num">10</div><div class="cover"><img src="https://i.scdn.co/image/ab67616d0000b2738b83ab2ca2c034de5bcaa634" alt="Buried Alive"></div><div><b>Buried Alive</b><small>Avenged Sevenfold • Nightmare</small></div><a class="play" href="https://srv.auvalys.id/p/PZX879G2" target="_blank">▶</a></div>
+
+  </div>
+  <a href="https://srv.auvalys.id/p/PZX879G2" target="_blank" style="display:block;text-align:center;margin-top:12px;background:#FF1E1E;color:#fff;padding:14px;border-radius:12px;text-decoration:none;font-weight:800;font-size:13px">▶ PLAY ALL DI AUVALYS — “Dhil a7x”</a>
+</div>
+
+  <div class="sec"><h2>QUOTE <span>✦</span></h2>
+    <div class="card"><p class="quote">“Seize the day or die regretting the time you lost.”<span>— AVENGED SEVENFOLD • SEIZE THE DAY</span></p></div>
+  </div>
+
+  <div class="sec"><h2>KARYA <span>✦</span></h2>
+    <div class="card"><div class="work"><div class="work-ic">💰</div><div><h3>— Finance App</h3><p>Catat duit, budget & goals. Tanpa login, tanpa iklan. Buat yang mau melek finansial tapi mager ribet.</p><span class="tag">COMING SOON • 2026</span></div></div></div>
+  </div>
+
+  <style>
+  .ic{width:42px;height:42px;min-width:42px;border-radius:12px;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center}
+  .ic img{width:100%;height:100%;object-fit:cover;display:block}
+  .ic.tiktok{background:#000}
+  .ic.tiktok img{width:70%;height:70%;object-fit:contain}
+</style>
+
+<!-- XAUUSD / GOLD TRADING - DHILZ -->
+<div class="sec"><h2>FOREX • GOLD HUNTER <span>👑 DHILZ TRADE</span></h2>
+  <div class="card" style="margin-bottom:12px">
+    <div style="display:flex;gap:14px">
+      <div style="width:54px;height:54px;min-width:54px;border-radius:14px;background:linear-gradient(135deg,#FACC15,#F97316);display:flex;align-items:center;justify-content:center;font-size:24px">👑</div>
+      <div>
+        <h3 style="font-size:15px">Trader XAUUSD • Gold </h3>
+        <p style="font-size:12.5px;color:#9CA3AF;line-height:1.55;margin-top:4px">Gue fokus di <b style="color:#fff">XAUUSD / GOLD</b> doang. Kenapa? Karena Gold itu jujur — geraknya cepet, volatil, ga banyak drama sideways kayak pair lain. Tapi kalo ga disiplin, Gold juga yang paling cepet ngabisin modal. <b style="color:#fff">Di Gold, yang menang itu yang sabar nunggu setup, bukan yang tiap menit entry.</b></p>
+      </div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:12px">
+      <span style="background:#2E2500;color:#FACC15;font-size:10px;font-weight:800;padding:4px 8px;border-radius:99px">👑 XAUUSD / GOLD</span>
+      <span style="background:#1A1A1A;color:#fff;font-size:10px;font-weight:700;padding:4px 8px;border-radius:99px;border:1px solid #333">✓ MT5</span>
+      <span style="background:#1A1A1A;color:#fff;font-size:10px;font-weight:700;padding:4px 8px;border-radius:99px;border:1px solid #333">✓ LONDON + NY SESSION</span>
+      <span style="background:#1A1A1A;color:#fff;font-size:10px;font-weight:700;padding:4px 8px;border-radius:99px;border:1px solid #333">✓ SCALPING + INTRADAY</span>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+    <div class="card"><b style="font-size:22px;color:#FACC15">1% / Trade</b><span style="font-size:11px;color:#9CA3AF;display:block;margin-top:2px">Risiko Per Trade<br>Gold brutal, lot harus kecil</span></div>
+    <div class="card"><b style="font-size:22px;color:#FACC15">1 : 2 - 1 : 3</b><span style="font-size:11px;color:#9CA3AF;display:block;margin-top:2px">Risk : Reward<br>SL 30-50 pips, TP 60-150 pips</span></div>
+    <div class="card"><b style="font-size:22px">19.00 - 23.00</b><span style="font-size:11px;color:#9CA3AF;display:block;margin-top:2px">Jam Favorit (WIB)<br>Overlap London - New York</span></div>
+    <div class="card"><b style="font-size:22px">Max 2 Trade</b><span style="font-size:11px;color:#9CA3AF;display:block;margin-top:2px">Per Hari<br>Loss 2x = Tutup laptop</span></div>
+  </div>
+
+  <div class="card" style="margin-top:12px">
+    <h3 style="font-size:14px;margin-bottom:8px">⚠️ Aturan Emas Gue di XAUUSD</h3>
+    <p style="font-size:12.5px;color:#9CA3AF;line-height:1.7">
+      1. <b style="color:#fff">Ga trade pas spread melebar.</b> News NFP / CPI / FOMC = libur. Gold pas news bisa loncat 100 pips dalam detik.<br>
+      2. <b style="color:#fff">Lot dihitung dari SL, bukan dari nafsu.</b> Contoh: modal $100, risiko 1% = $1, SL 50 pips = lot 0.02. Udah, ga ditambah-tambah.<br>
+      3. <b style="color:#fff">Nunggu konfirmasi, bukan nebak.</b> Tunggu break structure / retest di M15 - H1, baru entry. Ga entry di tengah jalan.<br>
+      4. <b style="color:#fff">Ga averaging / martingale.</b> Kalo SL kena, ya kena. Ga ditambah lot buat balas dendam.<br>
+      5. <b style="color:#fff">Jurnal Gold tiap hari.</b> Jam berapa entry, kenapa entry, hasilnya apa.
+    </p>
+    <p style="font-size:11px;color:#666;margin-top:10px">* Sharing pengalaman pribadi di XAUUSD, bukan sinyal / ajakan trading. Gold sangat volatil, bisa loss besar dalam waktu singkat. Selalu pake SL & DYOR.</p>
+  </div>
+
+  <a href="https://wa.me/628816118707?text=Halo%20Dhilz,%20gue%20mau%20diskusi%20XAUUSD%20%26%20risk%20management" target="_blank" style="display:block;text-align:center;margin-top:12px;background:#FACC15;color:#000;padding:13px;border-radius:12px;text-decoration:none;font-weight:800;font-size:13px">👑 DISKUSI XAUUSD — CHAT GUE</a>
+</div>
+  
+<div class="sec"><h2>CONNECT <span>↗</span></h2>
+  <!-- INSTAGRAM - LOGO ASLI -->
+  <a class="link" href="https://instagram.com/dzyy.09">
+    <div class="ic instagram"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram"></div>
+    <div><b>Instagram</b><small>@dzyy.09</small></div><div class="arr">→</div>
+  </a>
+
+  <!-- TIKTOK - LOGO ASLI -->
+  <a class="link" href="https://tiktok.com/@dilzy14">
+    <div class="ic tiktok"><img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" alt="TikTok"></div>
+    <div><b>TikTok</b><small>@dilzy14</small></div><div class="arr">→</div>
+  </a>
+
+  <!-- WHATSAPP - LOGO ASLI -->
+  <a class="link" href="https://wa.me/628816118707">
+    <div class="ic WhatsApp"><img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp"></div>
+    <div><b>WhatsApp</b><small>+62 881-6118-707</small></div><div class="arr">→</div>
+  </a>
+
+  <!-- EMAIL / GMAIL - LOGO ASLI -->
+  <a class="link" href="mailto:dhilzzxtrade@gmail.com">
+    <div class="ic"><img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email"></div>
+    <div><b>Email / Bisnis</b><small>dhilzzxtrade@gmail.com</small></div><div class="arr">→</div>
+  </a>
+</div>
+
+
+  <p class="foot"><b>© 2026 DHILZZ.WEB.ID — DHILZ</b><br>CRIMINAL EDITION • Made with 💀 in Ny<br>Playlist: Dhil a7x di Auvalys</p>
+
+<!-- INSTALL PWA DHILZZ - MUNCUL 5 DETIK DOANG - FINAL 1X -->
+<div id="installBox" style="display:none;position:fixed;bottom:16px;left:16px;right:16px;z-index:99;background:#FF1E1E;color:#fff;padding:14px 16px;border-radius:16px;align-items:center;justify-content:space-between;box-shadow:0 10px 30px rgba(0,0,0,.5)">
+  <div><b style="font-size:13px">Install dhilzz.web.id 📱</b><div style="font-size:11px;opacity:.9">Jadi aplikasi di HP lu, ga makan penyimpanan</div></div>
+  <div style="display:flex;gap:8px;align-items:center">
+    <button id="installBtn" style="background:#fff;color:#000;border:none;padding:10px 14px;border-radius:10px;font-weight:800;font-size:12px;white-space:nowrap">INSTALL</button>
+    <button id="closeInstall" style="background:rgba(255,255,255,.2);color:#fff;border:none;width:30px;height:30px;border-radius:50%;font-size:14px">✕</button>
+  </div>
+</div>
+<script>
+if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }
+let deferredPrompt; let installTimer;
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault(); deferredPrompt = e;
+  const box = document.getElementById('installBox');
+  box.style.display = 'flex';
+  clearTimeout(installTimer);
+  installTimer = setTimeout(() => { box.style.display = 'none'; }, 5000);
+});
+document.getElementById('installBtn').addEventListener('click', async () => {
+  if (deferredPrompt) { deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; document.getElementById('installBox').style.display = 'none'; }
+  else { alert('Di Chrome: titik 3 > Tambahkan ke Layar Utama'); }
+});
+document.getElementById('closeInstall').addEventListener('click', () => {
+  document.getElementById('installBox').style.display = 'none'; clearTimeout(installTimer);
+});
+</script>
+
+<!-- POSTER BURONAN V2 - TEMPEL DI ATAS </body> -->
+<div style="background:#111;border:2px solid #FFD700;border-radius:16px;padding:20px;margin:20px 12px;text-align:center">
+  <h3 style="color:#FFD700;margin:0">🚨 BIKIN POSTER BURONAN LU 🚨</h3>
+  <input id="nama-buronan2" placeholder="Masukin nama lu..." style="padding:12px;width:85%;border-radius:10px;border:none;margin:12px 0;text-align:center">
+  <br>
+  <button onclick="bikinPoster2()" style="background:#FFD700;border:none;padding:12px 20px;border-radius:99px;font-weight:bold;cursor:pointer">BUAT POSTER</button>
+
+  <div id="hasil-poster2" style="display:none;margin-top:16px;background:#f5e6c4;color:#000;padding:0;border:4px solid #000;border-radius:4px;overflow:hidden">
+    <div style="background:#000;color:#fff;padding:10px;letter-spacing:5px;font-weight:900;font-size:22px">WANTED</div>
+    <div style="padding:4px;font-size:11px;letter-spacing:2px">DEAD OR ALIVE • DHILZZ FBI</div>
+    <!-- INPUT FOTO -->
+<input type="file" id="input-foto" accept="image/*" style="display:none" onchange="gantiFoto(event)">
+<button onclick="document.getElementById('input-foto').click()" style="background:#000;color:#fff;padding:10px 16px;border-radius:99px;cursor:pointer;margin-bottom:10px">📸 PILIH FOTO LU</button>
+<br>
+<img id="poster-foto2" src="https://i.pravatar.cc/300?u=buronan" style="width:180px;height:180px;object-fit:cover;border:3px solid #000;margin:10px auto;display:block;filter:grayscale(1) contrast(1.2)">
+    <h2 id="poster-nama2" style="font-size:32px;margin:0">DYY</h2>
+    <p style="margin:4px 0;font-weight:bold">KASUS: TERLALU GANTENG / CANTIK</p>
+    <div style="background:#B91C1C;color:#fff;padding:10px;font-weight:900;font-size:20px">BOUNTY: $<span id="poster-bounty2">2.908.260</span></div>
+    <p style="font-size:11px;padding:8px">LAPOR KE @dzyy.09 JIKA MELIHAT ORANG INI</p>
+  </div>
+</div>
+<script>
+function bikinPoster2(){
+  let n = document.getElementById('nama-buronan2').value || 'ANONIM';
+  document.getElementById('poster-nama2').textContent = n.toUpperCase();
+  document.getElementById('poster-bounty2').textContent = (Math.floor(Math.random()*9000000)+100000).toLocaleString('id-ID');
+  document.getElementById('hasil-poster2').style.display='block';
+  document.getElementById('hasil-poster2').scrollIntoView({behavior:'smooth'});
+}
+  function gantiFoto(event){
+  let file = event.target.files[0];
+  if(file){
+    let url = URL.createObjectURL(file);
+    document.getElementById('poster-foto2').src = url;
+  }
+  }
+</script>
+  <div style="text-align:center" onclick="document.getElementById('surat').classList.toggle('hidden')">
+<div style="font-size:60px;cursor:pointer">✉️</div>
+<p>Klik amplop</p>
+</div>
+<div id="surat" class="hidden" style="width:320px;max-width:90%;margin:10px auto;background:#fff;color:#000;padding:20px;border-radius:10px;text-align:left">
+<b>Untuk Kamu,</b><br><br>Makasih udah mampir ke web gue. Jangan lupa senyum hari ini.<br><br>- Dhilz
+</div>
+  <script>
+let klik = 0;
+function rahasia(){
+  klik++;
+  let t = document.getElementById('rahasiaText');
+  if(klik==1) t.textContent = "Eh... jangan dipencet lagi...";
+  else if(klik==2) t.textContent = "Serius, ini rahasia FBI...";
+  else if(klik>=3){
+    document.getElementById('pageHome').style.display = 'none';
+    document.getElementById('pageRahasia').style.display = 'block';
+    window.scrollTo(0,0);
+  }
+}
+function balikHome(){
+  document.getElementById('pageRahasia').style.display = 'none';
+  document.getElementById('pageHome').style.display = 'block';
+  window.scrollTo(0,0);
+    }
+    </script>
+  <script>
+function siren(e){
+  if(e) e.stopPropagation();
+
+  // 1. KEDIP 10 DETIK
+  let s = document.getElementById('siren');
+  s.style.opacity = 0.25;
+  let ganti = 0;
+  let kedip = setInterval(()=>{
+    s.style.background = ganti % 2 == 0 ? 'red' : 'blue';
+    ganti++;
+  },200);
+  setTimeout(()=>{ clearInterval(kedip); s.style.opacity = 0; }, 10000);
+
+  // 2. AUDIO WEE-WOO 10 DETIK
+  try{
+    let ctx = new (window.AudioContext || window.webkitAudioContext)();
+    let o = ctx.createOscillator();
+    let g = ctx.createGain();
+    o.connect(g); g.connect(ctx.destination);
+    o.type = 'sawtooth';
+    g.gain.value = 0.08;
+    o.start();
+    let naik = true;
+    let bunyi = setInterval(()=>{
+      o.frequency.setValueAtTime(naik ? 1200 : 600, ctx.currentTime);
+      naik = !naik;
+    },400);
+    setTimeout(()=>{ clearInterval(bunyi); o.stop(); }, 10000);
+  }catch(err){}
+
+  // 3. TEKS + COUNTDOWN
+  let t2 = document.getElementById('rahasiaText');
+  if(t2) t2.textContent = "WEE WOO! 🚨 DHILZ KABUR LEWAT SINI!";
+  countdown();
+    }
+   
+    function countdown(){
+  let c = document.getElementById('countdown');
+  let detik = 10;
+  c.textContent = "POLISI DATANG DALAM " + detik + " DETIK!";
+  let interval = setInterval(()=>{
+    detik--;
+    if(detik > 0){
+      c.textContent = "POLISI DATANG DALAM " + detik + " DETIK! LARI!!";
+    } else {
+      clearInterval(interval);
+      c.textContent = "DOR! KETANGKEP! 🚓";
+    }
+  },1000);
+    }
+    function fbiMode(){
+  document.body.classList.toggle('fbi-mode');
+  let t2 = document.getElementById('rahasiaText');
+  if(document.body.classList.contains('fbi-mode')){
+    if(t2) t2.textContent = "ACCESS GRANTED 🟢 - SELAMAT DATANG AGEN DHILZ";
+  } else {
+    if(t2) t2.textContent = "FBI MODE OFF - BALIK JADI BURONAN LAGI";
+  }
+    }
+  </script>
+  </div>
+  </div>
+
+  <!-- HALAMAN RAHASIA - keliatannya pisah, padahal 1 file -->
+<div id="pageRahasia" style="display:none; background:#000; color:#fff; min-height:100vh; text-align:center; padding:60px 20px; font-family:'Courier New',monospace">
+  <div style="background:#ff2a2a;display:inline-block;padding:6px 14px;font-weight:bold;font-size:12px">⚠ FILE TERKLASIFIKASI - LEVEL S</div>
+  <h1 style="font-size:42px;color:#0f0;text-shadow:0 0 20px #0f0;margin:18px 0">LU NEMBUS<br>HALAMAN RAHASIA</h1>
+  <p style="color:#aaa">Cuma 1 dari 578 orang yang bisa sampe sini.</p>
+
+  <div style="max-width:480px;margin:25px auto;background:#111;border:1px solid #333;border-radius:20px;padding:22px;text-align:left">
+    <p style="display:flex;justify-content:space-between"><span>Nama Buronan</span><b>DHILZ</b></p>
+    <p style="display:flex;justify-content:space-between;margin-top:12px"><span>Status</span><b style="color:#ff2a2a">MASIH BURON</b></p>
+    <p style="display:flex;justify-content:space-between;margin-top:12px"><span>Kelemahan</span><b>Takut cuking</b></p>
+    <div style="background:#0f0;color:#000;text-align:center;padding:14px;border-radius:12px;font-weight:bold;margin-top:16px">PASSWORD: crimiy-ganteng-578</div>
+  </div>
+
+  <div style="max-width:480px;margin:0 auto;background:#1a0000;border:1px solid #ff2a2a;border-radius:16px;padding:18px">
+    <h3 style="color:#ff2a2a">🤫 RAHASIA TERBESAR DHILZ</h3>
+    <p style="margin-top:8px;line-height:1.6">Padahal sok FBI, sok buronan, Jangan bilang Dhilz ya.</p>
+  </div>
+
+  <button onclick="balikHome()" style="margin-top:20px;padding:14px 20px;background:#ffcc00;border:none;border-radius:12px;font-weight:bold;width:100%;max-width:480px">← BALIK & SEMBUNYI</button>
+</div>
+  
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "name": "DHILZ — dhilzz.web.id",
+  "short_name": "dhilzz",
+  "description": "Dhilz — XAUUSD Trader • Creator • App Builder",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#FF1E1E",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "foto-gue.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "foto-gue.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "foto-gue.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "maskable"
+    }
+  ]
+}
